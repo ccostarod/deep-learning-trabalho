@@ -1,0 +1,21 @@
+experiment:
+  name: "vit_b16_flowers102_baseline"
+  seed: 2130
+
+dataset:
+  name: "flowers102"
+  data_dir: "./data"
+  image_size: 224
+  batch_size: 32
+  num_workers: 2
+
+model:
+  pretrained: true
+  num_classes: 102
+  dropout: 0.1
+
+training:
+  epochs: 15
+  learning_rate: 0.00003
+  weight_decay: 0.05
+  early_stopping_patience: 8
